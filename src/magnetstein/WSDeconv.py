@@ -1,6 +1,6 @@
 #! /usr/bin/python3
-from masserstein import Spectrum
-from masserstein import estimate_proportions
+from magnetstein import Spectrum
+from magnetstein import estimate_proportions
 from getopt import getopt
 import numpy as np
 import sys

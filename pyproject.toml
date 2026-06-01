@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "magnetstein"
+version = "1.0.0"
+description = "A library for analysis of Mass Spectrometry data using the Wasserstein metric"
+keywords = ["mass spectrometry", "spectral deconvolution"]
+requires-python = ">=3.6"
+dependencies = [
+    "IsoSpecPy",
+    "numpy>=2.0.0",
+    "scipy",
+    "pulp",
+    "tqdm",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "License :: OSI Approved :: MIT License",
+]
+
+[project.optional-dependencies]
+graphics = ["matplotlib"]
+
+[project.scripts]
+WSDistance = "magnetstein.WSDistance:main"
+WSDeconv = "magnetstein.WSDeconv:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

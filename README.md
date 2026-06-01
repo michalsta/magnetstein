@@ -4,7 +4,7 @@
 
 This repository contains software tools which allow to compare nuclear magnetic resonance (NMR) spectra and solve quantification task, i.e. estimate amounts of components in a mixture using the Wasserstein distance. Find out more [here.](https://doi.org/10.1021/acs.analchem.3c03594)
 
-Magnetstein is a modification of the algorithm from a Python3 package dedicated for mass spectrometry, called `masserstein` (available [here](https://github.com/mciach/masserstein)). 
+Magnetstein is a modification of the algorithm from a Python3 package dedicated for mass spectrometry, called `magnetstein` (available [here](https://github.com/mciach/magnetstein)). 
 
 You can read a popular science article (Polish only) about Magnetstein [here](https://serwisnaukowy.uw.edu.pl/informatyka-na-pomoc-biologii-algorytm-z-uw-rozszyfrowuje-leki-i-sklad-ludzkiego-ciala/).
 
@@ -84,7 +84,7 @@ in the commandline. Then, install the package by running the `setup.py` file:
 python3 setup.py install --user
 ```
 
-This will install the `masserstein` package for the current user (including NMR spectroscopy tool Magnetstein).  
+This will install the `magnetstein` package for the current user (including NMR spectroscopy tool Magnetstein).  
 
 You will also need to have the following packages installed (all available via pip):
 
